@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T08:04:51.500Z",
+  "updatedAt": "2026-11-29T20:42:12.044Z",
   "team": "Brazuca FC",
   "season": "2026/27",
   "source": "https://fraservalleysoccer.spappz.com/webapps/spappz_live/team_info?reg_year=2027&id=1073",
@@ -9,14 +9,14 @@
     {
       "pos": 1,
       "team": "Brazuca FC",
-      "gp": 8,
-      "w": 8,
+      "gp": 9,
+      "w": 9,
       "d": 0,
       "l": 0,
-      "gf": 44,
-      "ga": 3,
-      "gd": 41,
-      "pts": 24
+      "gf": 52,
+      "ga": 5,
+      "gd": 47,
+      "pts": 27
     },
     {
       "pos": 2,
@@ -81,13 +81,13 @@
     {
       "pos": 7,
       "team": "Ridge Meadows Chargers",
-      "gp": 8,
+      "gp": 9,
       "w": 1,
       "d": 0,
-      "l": 7,
-      "gf": 11,
-      "ga": 30,
-      "gd": -19,
+      "l": 8,
+      "gf": 13,
+      "ga": 38,
+      "gd": -25,
       "pts": 3
     }
   ]
