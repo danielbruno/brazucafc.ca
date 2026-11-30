@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T03:15:15.540Z",
+  "updatedAt": "2026-11-30T08:43:30.595Z",
   "channel": "https://www.youtube.com/channel/UCuhfgqcKy52XbyH6wOd0ytQ",
   "games": {
     "2026-10-02T20:45:00-07:00": {
@@ -64,6 +64,13 @@
         "title": "⚽ BRAZUCA FC 5️⃣ x 1️⃣ PoCo FC Revolution | FULL MATCH – RAW FOOTAGE",
         "publishedAt": "2026-11-24T01:51:48+00:00",
         "durationSeconds": 6037
+      }
+    },
+    "2026-11-28T20:00:00-07:00": {
+      "full": {
+        "id": "Xl5wsoyTzKg",
+        "title": "Brazuca FC 8–2 Ridge Meadows Chargers | RAW FOOTAGE | FVSL Masters 3 | 2026/27 Season",
+        "publishedAt": "2026-11-30T04:05:54+00:00"
       }
     }
   }

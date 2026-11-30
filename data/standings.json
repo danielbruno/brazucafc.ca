@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:42:12.044Z",
+  "updatedAt": "2026-11-30T08:43:29.163Z",
   "team": "Brazuca FC",
   "season": "2026/27",
   "source": "https://fraservalleysoccer.spappz.com/webapps/spappz_live/team_info?reg_year=2027&id=1073",
@@ -21,25 +21,25 @@
     {
       "pos": 2,
       "team": "LUSA Heat",
-      "gp": 9,
-      "w": 6,
+      "gp": 10,
+      "w": 7,
       "d": 1,
       "l": 2,
-      "gf": 21,
+      "gf": 27,
       "ga": 21,
-      "gd": 0,
-      "pts": 19
+      "gd": 6,
+      "pts": 22
     },
     {
       "pos": 3,
       "team": "AC Fury",
-      "gp": 9,
+      "gp": 10,
       "w": 6,
       "d": 0,
-      "l": 3,
+      "l": 4,
       "gf": 25,
-      "ga": 11,
-      "gd": 14,
+      "ga": 17,
+      "gd": 8,
       "pts": 18
     },
     {
