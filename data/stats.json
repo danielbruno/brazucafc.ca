@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-22T04:06:43Z",
+  "updatedAt": "2026-12-01T05:52:56Z",
   "legend": [
     [
       "G",
@@ -35,9 +35,9 @@
         "slug": "diego",
         "photo": "assets/img/squad/diego.jpg",
         "stats": {
-          "g": 9,
-          "a": 7,
-          "gPlusA": 16
+          "g": 11,
+          "a": 10,
+          "gPlusA": 21
         }
       },
       {
@@ -52,9 +52,9 @@
         "slug": "henrique",
         "photo": "assets/img/squad/henrique.jpg",
         "stats": {
-          "g": 7,
-          "a": 4,
-          "gPlusA": 11
+          "g": 10,
+          "a": 6,
+          "gPlusA": 16
         }
       },
       {
@@ -69,43 +69,9 @@
         "slug": "felipe",
         "photo": "assets/img/squad/felipe.jpg",
         "stats": {
-          "g": 3,
-          "a": 6,
-          "gPlusA": 9
-        }
-      },
-      {
-        "key": "samuel-moura",
-        "nickname": "Sam",
-        "name": "Samuel Moura",
-        "number": 7,
-        "position": "Forwards",
-        "positionOrder": 6,
-        "foot": "Right",
-        "current": true,
-        "slug": "sam",
-        "photo": "assets/img/squad/sam.jpg",
-        "stats": {
-          "g": 3,
-          "a": 3,
-          "gPlusA": 6
-        }
-      },
-      {
-        "key": "andre-pinage",
-        "nickname": "Hulk",
-        "name": "Andre Pinage",
-        "number": 11,
-        "position": "Forwards",
-        "positionOrder": 6,
-        "foot": "Right",
-        "current": true,
-        "slug": "hulk",
-        "photo": "assets/img/squad/hulk.jpg",
-        "stats": {
-          "g": 4,
-          "a": 1,
-          "gPlusA": 5
+          "g": 5,
+          "a": 7,
+          "gPlusA": 12
         }
       },
       {
@@ -120,9 +86,60 @@
         "slug": "igor",
         "photo": "assets/img/squad/igor.jpg",
         "stats": {
-          "g": 3,
+          "g": 5,
+          "a": 2,
+          "gPlusA": 7
+        }
+      },
+      {
+        "key": "samuel-moura",
+        "nickname": "Sam",
+        "name": "Samuel Moura",
+        "number": 7,
+        "position": "Forwards",
+        "positionOrder": 6,
+        "foot": "Right",
+        "current": true,
+        "slug": "sam",
+        "photo": "assets/img/squad/sam.jpg",
+        "stats": {
+          "g": 4,
+          "a": 3,
+          "gPlusA": 7
+        }
+      },
+      {
+        "key": "andre-pinage",
+        "nickname": "Hulk",
+        "name": "Andre Pinage",
+        "number": 11,
+        "position": "Forwards",
+        "positionOrder": 6,
+        "foot": "Right",
+        "current": true,
+        "slug": "hulk",
+        "photo": "assets/img/squad/hulk.jpg",
+        "stats": {
+          "g": 5,
           "a": 1,
-          "gPlusA": 4
+          "gPlusA": 6
+        }
+      },
+      {
+        "key": "alison-marangao",
+        "nickname": "Alison",
+        "name": "Alison Marangao",
+        "number": 10,
+        "position": "Defensive Midfielders",
+        "positionOrder": 4,
+        "foot": "Right",
+        "current": true,
+        "slug": "alison",
+        "photo": "assets/img/squad/alison.jpg",
+        "stats": {
+          "g": 1,
+          "a": 5,
+          "gPlusA": 6
         }
       },
       {
@@ -137,22 +154,39 @@
         "slug": "gabriel",
         "photo": "assets/img/squad/gabriel.jpg",
         "stats": {
-          "g": 2,
+          "g": 3,
           "a": 1,
+          "gPlusA": 4
+        }
+      },
+      {
+        "key": "marcelo-ribeiro",
+        "nickname": "Marcelo",
+        "name": "Marcelo Ribeiro",
+        "number": 20,
+        "position": "Forwards",
+        "positionOrder": 6,
+        "foot": "Right",
+        "current": true,
+        "slug": "marcelo",
+        "photo": "assets/img/squad/marcelo.jpg",
+        "stats": {
+          "g": 3,
+          "a": 0,
           "gPlusA": 3
         }
       },
       {
-        "key": "alison-marangao",
-        "nickname": "Alison",
-        "name": "Alison Marangao",
-        "number": 10,
-        "position": "Defensive Midfielders",
-        "positionOrder": 4,
+        "key": "tomas-morais",
+        "nickname": "Tom",
+        "name": "Tomas Morais",
+        "number": 25,
+        "position": "Full-Backs",
+        "positionOrder": 2,
         "foot": "Right",
         "current": true,
-        "slug": "alison",
-        "photo": "assets/img/squad/alison.jpg",
+        "slug": "tom",
+        "photo": "assets/img/squad/tom.jpg",
         "stats": {
           "g": 1,
           "a": 2,
@@ -173,6 +207,23 @@
         "stats": {
           "g": 1,
           "a": 2,
+          "gPlusA": 3
+        }
+      },
+      {
+        "key": "leonardo-da-ruiz-correia",
+        "nickname": "Leo",
+        "name": "Leonardo da Ruiz Correia",
+        "number": 2,
+        "position": "Full-Backs",
+        "positionOrder": 2,
+        "foot": "Right",
+        "current": true,
+        "slug": "leo",
+        "photo": "assets/img/squad/leo.jpg",
+        "stats": {
+          "g": 0,
+          "a": 3,
           "gPlusA": 3
         }
       },
@@ -211,33 +262,16 @@
         }
       },
       {
-        "key": "marcelo-ribeiro",
-        "nickname": "Marcelo",
-        "name": "Marcelo Ribeiro",
-        "number": 20,
-        "position": "Forwards",
-        "positionOrder": 6,
-        "foot": "Right",
-        "current": true,
-        "slug": "marcelo",
-        "photo": "assets/img/squad/marcelo.jpg",
-        "stats": {
-          "g": 1,
-          "a": 0,
-          "gPlusA": 1
-        }
-      },
-      {
-        "key": "leonardo-da-ruiz-correia",
-        "nickname": "Leo",
-        "name": "Leonardo da Ruiz Correia",
-        "number": 2,
+        "key": "ryan-jobb",
+        "nickname": "Ryan",
+        "name": "Ryan Jobb",
+        "number": 21,
         "position": "Full-Backs",
         "positionOrder": 2,
         "foot": "Right",
         "current": true,
-        "slug": "leo",
-        "photo": "assets/img/squad/leo.jpg",
+        "slug": "ryan",
+        "photo": "assets/img/squad/ryan.jpg",
         "stats": {
           "g": 0,
           "a": 1,
@@ -245,16 +279,16 @@
         }
       },
       {
-        "key": "tomas-morais",
-        "nickname": "Tom",
-        "name": "Tomas Morais",
-        "number": 25,
-        "position": "Full-Backs",
-        "positionOrder": 2,
+        "key": "pedro-koster",
+        "nickname": "Giga",
+        "name": "Pedro Koster",
+        "number": 22,
+        "position": "Defensive Midfielders",
+        "positionOrder": 4,
         "foot": "Right",
         "current": true,
-        "slug": "tom",
-        "photo": "assets/img/squad/tom.jpg",
+        "slug": "giga",
+        "photo": "assets/img/squad/giga.jpg",
         "stats": {
           "g": 0,
           "a": 1,
@@ -289,23 +323,6 @@
         "current": true,
         "slug": "comunale",
         "photo": "assets/img/squad/comunale.jpg",
-        "stats": {
-          "g": 0,
-          "a": 0,
-          "gPlusA": 0
-        }
-      },
-      {
-        "key": "ryan-jobb",
-        "nickname": "Ryan",
-        "name": "Ryan Jobb",
-        "number": 21,
-        "position": "Full-Backs",
-        "positionOrder": 2,
-        "foot": "Right",
-        "current": true,
-        "slug": "ryan",
-        "photo": "assets/img/squad/ryan.jpg",
         "stats": {
           "g": 0,
           "a": 0,
@@ -362,29 +379,12 @@
           "a": 0,
           "gPlusA": 0
         }
-      },
-      {
-        "key": "pedro-koster",
-        "nickname": "Giga",
-        "name": "Pedro Koster",
-        "number": 22,
-        "position": "Defensive Midfielders",
-        "positionOrder": 4,
-        "foot": "Right",
-        "current": true,
-        "slug": "giga",
-        "photo": "assets/img/squad/giga.jpg",
-        "stats": {
-          "g": 0,
-          "a": 0,
-          "gPlusA": 0
-        }
       }
     ],
     "totals": {
-      "g": 36,
-      "a": 30,
-      "gPlusA": 66,
+      "g": 51,
+      "a": 45,
+      "gPlusA": 96,
       "players": 21
     }
   },
@@ -403,24 +403,6 @@
     ],
     "players": [
       {
-        "key": "andre-pinage",
-        "nickname": "Hulk",
-        "name": "Andre Pinage",
-        "number": 11,
-        "position": "Forwards",
-        "positionOrder": 6,
-        "foot": "Right",
-        "current": true,
-        "slug": "hulk",
-        "photo": "assets/img/squad/hulk.jpg",
-        "stats": {
-          "g": 31,
-          "a": 1,
-          "gPlusA": 32
-        },
-        "seasons": 4
-      },
-      {
         "key": "diego-sampaio",
         "nickname": "Diego",
         "name": "Diego Sampaio",
@@ -432,11 +414,29 @@
         "slug": "diego",
         "photo": "assets/img/squad/diego.jpg",
         "stats": {
-          "g": 24,
-          "a": 8,
-          "gPlusA": 32
+          "g": 26,
+          "a": 11,
+          "gPlusA": 37
         },
         "seasons": 3
+      },
+      {
+        "key": "andre-pinage",
+        "nickname": "Hulk",
+        "name": "Andre Pinage",
+        "number": 11,
+        "position": "Forwards",
+        "positionOrder": 6,
+        "foot": "Right",
+        "current": true,
+        "slug": "hulk",
+        "photo": "assets/img/squad/hulk.jpg",
+        "stats": {
+          "g": 32,
+          "a": 1,
+          "gPlusA": 33
+        },
+        "seasons": 4
       },
       {
         "key": "ramon-jorio",
@@ -457,24 +457,6 @@
         "seasons": 1
       },
       {
-        "key": "samuel-moura",
-        "nickname": "Sam",
-        "name": "Samuel Moura",
-        "number": 7,
-        "position": "Forwards",
-        "positionOrder": 6,
-        "foot": "Right",
-        "current": true,
-        "slug": "sam",
-        "photo": "assets/img/squad/sam.jpg",
-        "stats": {
-          "g": 11,
-          "a": 4,
-          "gPlusA": 15
-        },
-        "seasons": 3
-      },
-      {
         "key": "felipe-moreira",
         "nickname": "Felipe",
         "name": "Felipe Moreira",
@@ -486,11 +468,29 @@
         "slug": "felipe",
         "photo": "assets/img/squad/felipe.jpg",
         "stats": {
-          "g": 7,
-          "a": 8,
-          "gPlusA": 15
+          "g": 9,
+          "a": 9,
+          "gPlusA": 18
         },
         "seasons": 4
+      },
+      {
+        "key": "samuel-moura",
+        "nickname": "Sam",
+        "name": "Samuel Moura",
+        "number": 7,
+        "position": "Forwards",
+        "positionOrder": 6,
+        "foot": "Right",
+        "current": true,
+        "slug": "sam",
+        "photo": "assets/img/squad/sam.jpg",
+        "stats": {
+          "g": 12,
+          "a": 4,
+          "gPlusA": 16
+        },
+        "seasons": 3
       },
       {
         "key": "henrique-noujeimi",
@@ -504,9 +504,9 @@
         "slug": "henrique",
         "photo": "assets/img/squad/henrique.jpg",
         "stats": {
-          "g": 7,
-          "a": 4,
-          "gPlusA": 11
+          "g": 10,
+          "a": 6,
+          "gPlusA": 16
         },
         "seasons": 1
       },
@@ -522,9 +522,27 @@
         "slug": "igor",
         "photo": "assets/img/squad/igor.jpg",
         "stats": {
-          "g": 6,
-          "a": 2,
-          "gPlusA": 8
+          "g": 8,
+          "a": 3,
+          "gPlusA": 11
+        },
+        "seasons": 3
+      },
+      {
+        "key": "alison-marangao",
+        "nickname": "Alison",
+        "name": "Alison Marangao",
+        "number": 10,
+        "position": "Defensive Midfielders",
+        "positionOrder": 4,
+        "foot": "Right",
+        "current": true,
+        "slug": "alison",
+        "photo": "assets/img/squad/alison.jpg",
+        "stats": {
+          "g": 3,
+          "a": 7,
+          "gPlusA": 10
         },
         "seasons": 3
       },
@@ -547,22 +565,22 @@
         "seasons": 1
       },
       {
-        "key": "alison-marangao",
-        "nickname": "Alison",
-        "name": "Alison Marangao",
-        "number": 10,
-        "position": "Defensive Midfielders",
-        "positionOrder": 4,
+        "key": "gabriel-lloyd",
+        "nickname": "P Bayer",
+        "name": "Gabriel Lloyd",
+        "number": 9,
+        "position": "Forwards",
+        "positionOrder": 6,
         "foot": "Right",
         "current": true,
-        "slug": "alison",
-        "photo": "assets/img/squad/alison.jpg",
+        "slug": "gabriel",
+        "photo": "assets/img/squad/gabriel.jpg",
         "stats": {
-          "g": 3,
-          "a": 4,
+          "g": 5,
+          "a": 2,
           "gPlusA": 7
         },
-        "seasons": 3
+        "seasons": 2
       },
       {
         "key": "renan-gouveia",
@@ -581,24 +599,6 @@
           "gPlusA": 6
         },
         "seasons": 4
-      },
-      {
-        "key": "gabriel-lloyd",
-        "nickname": "P Bayer",
-        "name": "Gabriel Lloyd",
-        "number": 9,
-        "position": "Forwards",
-        "positionOrder": 6,
-        "foot": "Right",
-        "current": true,
-        "slug": "gabriel",
-        "photo": "assets/img/squad/gabriel.jpg",
-        "stats": {
-          "g": 4,
-          "a": 2,
-          "gPlusA": 6
-        },
-        "seasons": 2
       },
       {
         "key": "alexandre-cesar",
@@ -691,6 +691,42 @@
         "seasons": 4
       },
       {
+        "key": "pedro-koster",
+        "nickname": "Giga",
+        "name": "Pedro Koster",
+        "number": 22,
+        "position": "Defensive Midfielders",
+        "positionOrder": 4,
+        "foot": "Right",
+        "current": true,
+        "slug": "giga",
+        "photo": "assets/img/squad/giga.jpg",
+        "stats": {
+          "g": 3,
+          "a": 1,
+          "gPlusA": 4
+        },
+        "seasons": 3
+      },
+      {
+        "key": "tomas-morais",
+        "nickname": "Tom",
+        "name": "Tomas Morais",
+        "number": 25,
+        "position": "Full-Backs",
+        "positionOrder": 2,
+        "foot": "Right",
+        "current": true,
+        "slug": "tom",
+        "photo": "assets/img/squad/tom.jpg",
+        "stats": {
+          "g": 2,
+          "a": 2,
+          "gPlusA": 4
+        },
+        "seasons": 3
+      },
+      {
         "key": "vitor-samone",
         "nickname": "Vitor",
         "name": "Vitor Samone",
@@ -709,22 +745,22 @@
         "seasons": 2
       },
       {
-        "key": "pedro-koster",
-        "nickname": "Giga",
-        "name": "Pedro Koster",
-        "number": 22,
-        "position": "Defensive Midfielders",
-        "positionOrder": 4,
+        "key": "leonardo-da-ruiz-correia",
+        "nickname": "Leo",
+        "name": "Leonardo da Ruiz Correia",
+        "number": 2,
+        "position": "Full-Backs",
+        "positionOrder": 2,
         "foot": "Right",
         "current": true,
-        "slug": "giga",
-        "photo": "assets/img/squad/giga.jpg",
+        "slug": "leo",
+        "photo": "assets/img/squad/leo.jpg",
         "stats": {
-          "g": 3,
-          "a": 0,
-          "gPlusA": 3
+          "g": 0,
+          "a": 4,
+          "gPlusA": 4
         },
-        "seasons": 3
+        "seasons": 2
       },
       {
         "key": "thiago-bernardo",
@@ -743,6 +779,24 @@
           "gPlusA": 3
         },
         "seasons": 1
+      },
+      {
+        "key": "marcelo-ribeiro",
+        "nickname": "Marcelo",
+        "name": "Marcelo Ribeiro",
+        "number": 20,
+        "position": "Forwards",
+        "positionOrder": 6,
+        "foot": "Right",
+        "current": true,
+        "slug": "marcelo",
+        "photo": "assets/img/squad/marcelo.jpg",
+        "stats": {
+          "g": 3,
+          "a": 0,
+          "gPlusA": 3
+        },
+        "seasons": 2
       },
       {
         "key": "claudio-coelho",
@@ -817,42 +871,6 @@
         "seasons": 2
       },
       {
-        "key": "tomas-morais",
-        "nickname": "Tom",
-        "name": "Tomas Morais",
-        "number": 25,
-        "position": "Full-Backs",
-        "positionOrder": 2,
-        "foot": "Right",
-        "current": true,
-        "slug": "tom",
-        "photo": "assets/img/squad/tom.jpg",
-        "stats": {
-          "g": 1,
-          "a": 1,
-          "gPlusA": 2
-        },
-        "seasons": 3
-      },
-      {
-        "key": "leonardo-da-ruiz-correia",
-        "nickname": "Leo",
-        "name": "Leonardo da Ruiz Correia",
-        "number": 2,
-        "position": "Full-Backs",
-        "positionOrder": 2,
-        "foot": "Right",
-        "current": true,
-        "slug": "leo",
-        "photo": "assets/img/squad/leo.jpg",
-        "stats": {
-          "g": 0,
-          "a": 2,
-          "gPlusA": 2
-        },
-        "seasons": 2
-      },
-      {
         "key": "eliel-souza",
         "nickname": "Eliel",
         "name": "Eliel Souza",
@@ -907,19 +925,19 @@
         "seasons": 1
       },
       {
-        "key": "marcelo-ribeiro",
-        "nickname": "Marcelo",
-        "name": "Marcelo Ribeiro",
-        "number": 20,
-        "position": "Forwards",
-        "positionOrder": 6,
+        "key": "ryan-jobb",
+        "nickname": "Ryan",
+        "name": "Ryan Jobb",
+        "number": 21,
+        "position": "Full-Backs",
+        "positionOrder": 2,
         "foot": "Right",
         "current": true,
-        "slug": "marcelo",
-        "photo": "assets/img/squad/marcelo.jpg",
+        "slug": "ryan",
+        "photo": "assets/img/squad/ryan.jpg",
         "stats": {
-          "g": 1,
-          "a": 0,
+          "g": 0,
+          "a": 1,
           "gPlusA": 1
         },
         "seasons": 2
@@ -997,24 +1015,6 @@
         "seasons": 1
       },
       {
-        "key": "ryan-jobb",
-        "nickname": "Ryan",
-        "name": "Ryan Jobb",
-        "number": 21,
-        "position": "Full-Backs",
-        "positionOrder": 2,
-        "foot": "Right",
-        "current": true,
-        "slug": "ryan",
-        "photo": "assets/img/squad/ryan.jpg",
-        "stats": {
-          "g": 0,
-          "a": 0,
-          "gPlusA": 0
-        },
-        "seasons": 2
-      },
-      {
         "key": "daniel-bruno-da-silva",
         "nickname": "Dani",
         "name": "Daniel Bruno",
@@ -1070,9 +1070,9 @@
       }
     ],
     "totals": {
-      "g": 164,
-      "a": 42,
-      "gPlusA": 206,
+      "g": 179,
+      "a": 57,
+      "gPlusA": 236,
       "players": 37
     }
   },
