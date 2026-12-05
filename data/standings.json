@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:43:29.163Z",
+  "updatedAt": "2026-12-05T08:03:21.556Z",
   "team": "Brazuca FC",
   "season": "2026/27",
   "source": "https://fraservalleysoccer.spappz.com/webapps/spappz_live/team_info?reg_year=2027&id=1073",
@@ -9,14 +9,14 @@
     {
       "pos": 1,
       "team": "Brazuca FC",
-      "gp": 9,
-      "w": 9,
+      "gp": 10,
+      "w": 10,
       "d": 0,
       "l": 0,
-      "gf": 52,
+      "gf": 62,
       "ga": 5,
-      "gd": 47,
-      "pts": 27
+      "gd": 57,
+      "pts": 30
     },
     {
       "pos": 2,
@@ -45,17 +45,29 @@
     {
       "pos": 4,
       "team": "Albion Legacy FC",
-      "gp": 9,
+      "gp": 10,
       "w": 3,
       "d": 2,
-      "l": 4,
+      "l": 5,
       "gf": 17,
-      "ga": 27,
-      "gd": -10,
+      "ga": 37,
+      "gd": -20,
       "pts": 11
     },
     {
       "pos": 5,
+      "team": "Poco FC Revolution",
+      "gp": 10,
+      "w": 3,
+      "d": 1,
+      "l": 6,
+      "gf": 16,
+      "ga": 25,
+      "gd": -9,
+      "pts": 10
+    },
+    {
+      "pos": 6,
       "team": "Ridge Meadows Gunners",
       "gp": 10,
       "w": 2,
@@ -67,27 +79,15 @@
       "pts": 8
     },
     {
-      "pos": 6,
-      "team": "Poco FC Revolution",
-      "gp": 9,
-      "w": 2,
-      "d": 1,
-      "l": 6,
-      "gf": 11,
-      "ga": 21,
-      "gd": -10,
-      "pts": 7
-    },
-    {
       "pos": 7,
       "team": "Ridge Meadows Chargers",
-      "gp": 9,
+      "gp": 10,
       "w": 1,
       "d": 0,
-      "l": 8,
-      "gf": 13,
-      "ga": 38,
-      "gd": -25,
+      "l": 9,
+      "gf": 17,
+      "ga": 43,
+      "gd": -26,
       "pts": 3
     }
   ]
