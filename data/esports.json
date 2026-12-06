@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:17:17.530Z",
+  "updatedAt": "2026-12-06T09:26:52.281Z",
   "club": {
     "id": "351608",
     "name": "eBrazuca FC",
@@ -376,22 +376,6 @@
       ]
     },
     {
-      "matchId": "162978243830411",
-      "playedAt": "2026-11-03T04:30:23.000Z",
-      "opponent": "blue lock x1",
-      "opponentId": "473",
-      "goalsFor": 1,
-      "goalsAgainst": 3,
-      "result": "L",
-      "motm": null,
-      "scorers": [
-        {
-          "name": "SandroJuniorBM",
-          "goals": 1
-        }
-      ]
-    },
-    {
       "matchId": "162594852680189",
       "playedAt": "2026-11-03T02:40:00.000Z",
       "opponent": "Xen FC",
@@ -420,6 +404,30 @@
         {
           "name": "SandroJuniorBM",
           "goals": 2
+        },
+        {
+          "name": "pinage10",
+          "goals": 1
+        }
+      ]
+    },
+    {
+      "matchId": "156808259940019",
+      "playedAt": "2026-11-01T00:14:58.000Z",
+      "opponent": "604 BC FC",
+      "opponentId": "72811",
+      "goalsFor": 3,
+      "goalsAgainst": 4,
+      "result": "L",
+      "motm": null,
+      "scorers": [
+        {
+          "name": "SandroJuniorBM",
+          "goals": 1
+        },
+        {
+          "name": "Samwiseee27",
+          "goals": 1
         },
         {
           "name": "pinage10",
