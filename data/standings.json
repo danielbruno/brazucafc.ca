@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:03:21.556Z",
+  "updatedAt": "2026-12-06T07:49:54.474Z",
   "team": "Brazuca FC",
   "season": "2026/27",
   "source": "https://fraservalleysoccer.spappz.com/webapps/spappz_live/team_info?reg_year=2027&id=1073",
@@ -33,14 +33,14 @@
     {
       "pos": 3,
       "team": "AC Fury",
-      "gp": 10,
+      "gp": 11,
       "w": 6,
-      "d": 0,
+      "d": 1,
       "l": 4,
-      "gf": 25,
-      "ga": 17,
+      "gf": 28,
+      "ga": 20,
       "gd": 8,
-      "pts": 18
+      "pts": 19
     },
     {
       "pos": 4,
@@ -69,14 +69,14 @@
     {
       "pos": 6,
       "team": "Ridge Meadows Gunners",
-      "gp": 10,
+      "gp": 11,
       "w": 2,
-      "d": 2,
+      "d": 3,
       "l": 6,
-      "gf": 21,
-      "ga": 37,
+      "gf": 24,
+      "ga": 40,
       "gd": -16,
-      "pts": 8
+      "pts": 9
     },
     {
       "pos": 7,
