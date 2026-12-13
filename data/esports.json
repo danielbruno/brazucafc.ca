@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:52:36.356Z",
+  "updatedAt": "2026-12-13T20:18:22.674Z",
   "club": {
     "id": "351608",
     "name": "eBrazuca FC",
@@ -8,18 +8,18 @@
     "stadium": "Estádio de ní"
   },
   "record": {
-    "gamesPlayed": 231,
-    "wins": 153,
-    "ties": 22,
-    "losses": 56,
-    "goals": 626,
-    "goalsAgainst": 342,
-    "goalDifference": 284,
+    "gamesPlayed": 238,
+    "wins": 156,
+    "ties": 25,
+    "losses": 57,
+    "goals": 639,
+    "goalsAgainst": 351,
+    "goalDifference": 288,
     "winRate": 66,
-    "skillRating": 2187,
+    "skillRating": 2210,
     "promotions": 11,
     "relegations": 0,
-    "winStreak": 0,
+    "winStreak": 1,
     "unbeatenStreak": 1
   },
   "positionCount": {
@@ -35,16 +35,16 @@
       "position": "forward",
       "proPosition": "25",
       "overall": 82,
-      "gamesPlayed": 170,
-      "goals": 166,
-      "assists": 111,
-      "winRate": 67,
+      "gamesPlayed": 177,
+      "goals": 169,
+      "assists": 113,
+      "winRate": 66,
       "rating": 7.7,
-      "motm": 35,
+      "motm": 36,
       "passSuccess": 77,
-      "passesMade": 2394,
-      "tackleSuccess": 9,
-      "tacklesMade": 193,
+      "passesMade": 2493,
+      "tackleSuccess": 8,
+      "tacklesMade": 196,
       "shotSuccess": 40,
       "cleanSheets": 1,
       "redCards": 0
@@ -55,17 +55,17 @@
       "position": "forward",
       "proPosition": "25",
       "overall": 85,
-      "gamesPlayed": 174,
-      "goals": 164,
-      "assists": 73,
-      "winRate": 66,
+      "gamesPlayed": 181,
+      "goals": 165,
+      "assists": 75,
+      "winRate": 65,
       "rating": 7.4,
       "motm": 14,
       "passSuccess": 74,
-      "passesMade": 2210,
+      "passesMade": 2313,
       "tackleSuccess": 55,
-      "tacklesMade": 105,
-      "shotSuccess": 34,
+      "tacklesMade": 107,
+      "shotSuccess": 33,
       "cleanSheets": 0,
       "redCards": 0
     },
@@ -75,16 +75,16 @@
       "position": "midfielder",
       "proPosition": "14",
       "overall": 87,
-      "gamesPlayed": 206,
+      "gamesPlayed": 213,
       "goals": 64,
       "assists": 75,
-      "winRate": 67,
+      "winRate": 66,
       "rating": 7.6,
-      "motm": 22,
+      "motm": 24,
       "passSuccess": 77,
-      "passesMade": 3187,
+      "passesMade": 3304,
       "tackleSuccess": 50,
-      "tacklesMade": 387,
+      "tacklesMade": 405,
       "shotSuccess": 32,
       "cleanSheets": 0,
       "redCards": 0
@@ -115,17 +115,17 @@
       "position": "midfielder",
       "proPosition": "14",
       "overall": 86,
-      "gamesPlayed": 108,
-      "goals": 43,
-      "assists": 84,
-      "winRate": 70,
+      "gamesPlayed": 115,
+      "goals": 46,
+      "assists": 86,
+      "winRate": 68,
       "rating": 7.5,
       "motm": 16,
       "passSuccess": 78,
-      "passesMade": 1929,
-      "tackleSuccess": 18,
-      "tacklesMade": 115,
-      "shotSuccess": 27,
+      "passesMade": 2055,
+      "tackleSuccess": 17,
+      "tacklesMade": 118,
+      "shotSuccess": 28,
       "cleanSheets": 1,
       "redCards": 0
     },
@@ -134,17 +134,17 @@
       "proName": "S. Moura",
       "position": "forward",
       "proPosition": "25",
-      "overall": 84,
-      "gamesPlayed": 75,
-      "goals": 40,
-      "assists": 45,
-      "winRate": 62,
+      "overall": 86,
+      "gamesPlayed": 80,
+      "goals": 44,
+      "assists": 47,
+      "winRate": 61,
       "rating": 7.8,
       "motm": 10,
-      "passSuccess": 75,
-      "passesMade": 1379,
+      "passSuccess": 76,
+      "passesMade": 1470,
       "tackleSuccess": 31,
-      "tacklesMade": 108,
+      "tacklesMade": 112,
       "shotSuccess": 36,
       "cleanSheets": 0,
       "redCards": 1
@@ -154,17 +154,17 @@
       "proName": "V. Ricci",
       "position": "forward",
       "proPosition": "25",
-      "overall": 82,
-      "gamesPlayed": 124,
-      "goals": 23,
-      "assists": 30,
-      "winRate": 71,
+      "overall": 83,
+      "gamesPlayed": 131,
+      "goals": 24,
+      "assists": 32,
+      "winRate": 70,
       "rating": 7.6,
-      "motm": 14,
+      "motm": 17,
       "passSuccess": 83,
-      "passesMade": 1849,
+      "passesMade": 1964,
       "tackleSuccess": 30,
-      "tacklesMade": 216,
+      "tacklesMade": 230,
       "shotSuccess": 31,
       "cleanSheets": 1,
       "redCards": 0
@@ -194,19 +194,19 @@
       "proName": "GOMEZ",
       "position": "defender",
       "proPosition": "5",
-      "overall": 89,
-      "gamesPlayed": 203,
+      "overall": 90,
+      "gamesPlayed": 210,
       "goals": 8,
       "assists": 10,
-      "winRate": 66,
+      "winRate": 65,
       "rating": 7.4,
-      "motm": 16,
+      "motm": 17,
       "passSuccess": 81,
-      "passesMade": 2315,
+      "passesMade": 2369,
       "tackleSuccess": 27,
-      "tacklesMade": 354,
+      "tacklesMade": 368,
       "shotSuccess": 25,
-      "cleanSheets": 10,
+      "cleanSheets": 12,
       "redCards": 3
     },
     {
@@ -214,17 +214,17 @@
       "proName": "Dani",
       "position": "midfielder",
       "proPosition": "14",
-      "overall": 85,
-      "gamesPlayed": 84,
+      "overall": 86,
+      "gamesPlayed": 86,
       "goals": 3,
       "assists": 6,
       "winRate": 69,
       "rating": 7.3,
       "motm": 9,
       "passSuccess": 83,
-      "passesMade": 823,
-      "tackleSuccess": 35,
-      "tacklesMade": 139,
+      "passesMade": 834,
+      "tackleSuccess": 36,
+      "tacklesMade": 142,
       "shotSuccess": 18,
       "cleanSheets": 7,
       "redCards": 0
@@ -292,6 +292,127 @@
   ],
   "matches": [
     {
+      "matchId": "250122615860084",
+      "playedAt": "2026-12-13T07:44:57.000Z",
+      "opponent": "Mega Bed",
+      "opponentId": "1190722",
+      "goalsFor": 4,
+      "goalsAgainst": 2,
+      "result": "W",
+      "motm": "phiLL0ve_u",
+      "scorers": [
+        {
+          "name": "CeloLudolfR",
+          "goals": 1
+        },
+        {
+          "name": "Matheusdvc",
+          "goals": 1
+        },
+        {
+          "name": "pinage10",
+          "goals": 1
+        }
+      ]
+    },
+    {
+      "matchId": "250168485970078",
+      "playedAt": "2026-12-13T07:25:42.000Z",
+      "opponent": "Mega Bed",
+      "opponentId": "1190722",
+      "goalsFor": 0,
+      "goalsAgainst": 2,
+      "result": "L",
+      "motm": "brunhms_220685",
+      "scorers": []
+    },
+    {
+      "matchId": "249980946770300",
+      "playedAt": "2026-12-13T07:06:04.000Z",
+      "opponent": "Mega Bed",
+      "opponentId": "1190722",
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "result": "D",
+      "motm": "viricciardi",
+      "scorers": []
+    },
+    {
+      "matchId": "250062605280092",
+      "playedAt": "2026-12-13T06:47:22.000Z",
+      "opponent": "Mega Bed",
+      "opponentId": "1190722",
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "result": "D",
+      "motm": "phiLL0ve_u",
+      "scorers": []
+    },
+    {
+      "matchId": "249926984500409",
+      "playedAt": "2026-12-13T06:28:08.000Z",
+      "opponent": "Mega Bed",
+      "opponentId": "1190722",
+      "goalsFor": 2,
+      "goalsAgainst": 2,
+      "result": "D",
+      "motm": "viricciardi",
+      "scorers": [
+        {
+          "name": "Matheusdvc",
+          "goals": 1
+        },
+        {
+          "name": "Samwiseee27",
+          "goals": 1
+        }
+      ]
+    },
+    {
+      "matchId": "250256033470179",
+      "playedAt": "2026-12-13T06:06:46.000Z",
+      "opponent": "WoodPulls FC",
+      "opponentId": "753045",
+      "goalsFor": 3,
+      "goalsAgainst": 2,
+      "result": "W",
+      "motm": "pinage10",
+      "scorers": [
+        {
+          "name": "pinage10",
+          "goals": 2
+        },
+        {
+          "name": "Samwiseee27",
+          "goals": 1
+        }
+      ]
+    },
+    {
+      "matchId": "249890950100240",
+      "playedAt": "2026-12-13T05:39:53.000Z",
+      "opponent": "FC TRIPLE K",
+      "opponentId": "159769",
+      "goalsFor": 4,
+      "goalsAgainst": 1,
+      "result": "W",
+      "motm": "viricciardi",
+      "scorers": [
+        {
+          "name": "Samwiseee27",
+          "goals": 2
+        },
+        {
+          "name": "viricciardi",
+          "goals": 1
+        },
+        {
+          "name": "Matheusdvc",
+          "goals": 1
+        }
+      ]
+    },
+    {
       "matchId": "249674641640265",
       "playedAt": "2026-12-13T00:46:17.000Z",
       "opponent": "K3 FC",
@@ -346,136 +467,14 @@
           "goals": 2
         }
       ]
-    },
-    {
-      "matchId": "249692383890392",
-      "playedAt": "2026-12-12T23:45:17.000Z",
-      "opponent": "Robson Rats FC",
-      "opponentId": "196637",
-      "goalsFor": 3,
-      "goalsAgainst": 1,
-      "result": "W",
-      "motm": "phiLL0ve_u",
-      "scorers": [
-        {
-          "name": "CeloLudolfR",
-          "goals": 1
-        },
-        {
-          "name": "phiLL0ve_u",
-          "goals": 1
-        },
-        {
-          "name": "pinage10",
-          "goals": 1
-        }
-      ]
-    },
-    {
-      "matchId": "249428791090463",
-      "playedAt": "2026-12-12T23:26:04.000Z",
-      "opponent": "FC Tijuana",
-      "opponentId": "73542",
-      "goalsFor": 1,
-      "goalsAgainst": 4,
-      "result": "L",
-      "motm": null,
-      "scorers": []
-    },
-    {
-      "matchId": "249612310330308",
-      "playedAt": "2026-12-12T23:09:24.000Z",
-      "opponent": "Frosty C33gs",
-      "opponentId": "1664195",
-      "goalsFor": 4,
-      "goalsAgainst": 3,
-      "result": "W",
-      "motm": null,
-      "scorers": [
-        {
-          "name": "pinage10",
-          "goals": 3
-        },
-        {
-          "name": "viricciardi",
-          "goals": 1
-        }
-      ]
-    },
-    {
-      "matchId": "249396647400085",
-      "playedAt": "2026-12-12T22:48:47.000Z",
-      "opponent": "Frosty C33gs",
-      "opponentId": "1664195",
-      "goalsFor": 3,
-      "goalsAgainst": 0,
-      "result": "W",
-      "motm": "Matheusdvc",
-      "scorers": [
-        {
-          "name": "CeloLudolfR",
-          "goals": 1
-        },
-        {
-          "name": "pinage10",
-          "goals": 1
-        }
-      ]
-    },
-    {
-      "matchId": "243688420790025",
-      "playedAt": "2026-12-10T04:03:21.000Z",
-      "opponent": "3K9 FC",
-      "opponentId": "343760",
-      "goalsFor": 0,
-      "goalsAgainst": 2,
-      "result": "L",
-      "motm": null,
-      "scorers": []
-    },
-    {
-      "matchId": "243544659100436",
-      "playedAt": "2026-12-10T03:45:20.000Z",
-      "opponent": "3K9 FC",
-      "opponentId": "343760",
-      "goalsFor": 2,
-      "goalsAgainst": 6,
-      "result": "L",
-      "motm": null,
-      "scorers": [
-        {
-          "name": "Samwiseee27",
-          "goals": 2
-        }
-      ]
-    },
-    {
-      "matchId": "243532639560094",
-      "playedAt": "2026-12-10T03:17:33.000Z",
-      "opponent": "Hormuz Straits",
-      "opponentId": "219968",
-      "goalsFor": 3,
-      "goalsAgainst": 0,
-      "result": "W",
-      "motm": "CeloLudolfR",
-      "scorers": [
-        {
-          "name": "CeloLudolfR",
-          "goals": 1
-        },
-        {
-          "name": "Matheusdvc",
-          "goals": 1
-        }
-      ]
     }
   ],
   "form": [
-    "D",
+    "W",
     "L",
-    "W",
-    "W",
-    "L"
+    "D",
+    "D",
+    "D"
   ],
   "source": {
     "name": "EA Sports FC Pro Clubs",
