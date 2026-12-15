@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:43:25.695Z",
+  "updatedAt": "2026-12-15T14:10:34.349Z",
   "channel": "https://www.youtube.com/channel/UCuhfgqcKy52XbyH6wOd0ytQ",
   "games": {
     "2026-10-02T20:45:00-07:00": {
@@ -78,6 +78,13 @@
         "id": "Gi4o5mjU45M",
         "title": "Brazuca FC 10–0 Albion Legacy FC | RAW FOOTAGE | FVSL Masters 3 – 2026/27 | XbotGo Falcon",
         "publishedAt": "2026-12-06T16:58:20+00:00"
+      }
+    },
+    "2026-12-13T18:00:00-07:00": {
+      "full": {
+        "id": "xV_iT_gldo8",
+        "title": "LUSA Heat 4–1 Brazuca FC | Full Match – Raw Footage | FVSL Masters 3 | 2026/27",
+        "publishedAt": "2026-12-15T06:08:50+00:00"
       }
     }
   }
