@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:35:50.627Z",
+  "updatedAt": "2026-12-19T22:30:12.356Z",
   "club": {
     "id": "351608",
     "name": "eBrazuca FC",
@@ -8,19 +8,19 @@
     "stadium": "Estádio de ní"
   },
   "record": {
-    "gamesPlayed": 251,
-    "wins": 165,
+    "gamesPlayed": 254,
+    "wins": 168,
     "ties": 26,
     "losses": 60,
-    "goals": 675,
-    "goalsAgainst": 370,
-    "goalDifference": 305,
+    "goals": 690,
+    "goalsAgainst": 373,
+    "goalDifference": 317,
     "winRate": 66,
     "skillRating": 2271,
     "promotions": 12,
     "relegations": 0,
-    "winStreak": 0,
-    "unbeatenStreak": 0
+    "winStreak": 3,
+    "unbeatenStreak": 3
   },
   "positionCount": {
     "midfielder": 5,
@@ -55,37 +55,17 @@
       "position": "forward",
       "proPosition": "25",
       "overall": 85,
-      "gamesPlayed": 193,
-      "goals": 177,
-      "assists": 81,
+      "gamesPlayed": 195,
+      "goals": 180,
+      "assists": 83,
       "winRate": 66,
       "rating": 7.4,
       "motm": 15,
       "passSuccess": 74,
-      "passesMade": 2475,
+      "passesMade": 2508,
       "tackleSuccess": 55,
-      "tacklesMade": 116,
+      "tacklesMade": 118,
       "shotSuccess": 33,
-      "cleanSheets": 0,
-      "redCards": 0
-    },
-    {
-      "name": "phiLL0ve_u",
-      "proName": "T. T Mendes",
-      "position": "midfielder",
-      "proPosition": "14",
-      "overall": 88,
-      "gamesPlayed": 220,
-      "goals": 64,
-      "assists": 76,
-      "winRate": 66,
-      "rating": 7.6,
-      "motm": 25,
-      "passSuccess": 77,
-      "passesMade": 3401,
-      "tackleSuccess": 49,
-      "tacklesMade": 419,
-      "shotSuccess": 32,
       "cleanSheets": 0,
       "redCards": 0
     },
@@ -94,19 +74,39 @@
       "proName": "Sonaldo",
       "position": "forward",
       "proPosition": "25",
-      "overall": 83,
-      "gamesPlayed": 93,
-      "goals": 60,
-      "assists": 68,
-      "winRate": 67,
+      "overall": 85,
+      "gamesPlayed": 96,
+      "goals": 66,
+      "assists": 73,
+      "winRate": 68,
       "rating": 7.2,
       "motm": 10,
       "passSuccess": 69,
-      "passesMade": 890,
+      "passesMade": 929,
       "tackleSuccess": 10,
-      "tacklesMade": 45,
-      "shotSuccess": 33,
+      "tacklesMade": 47,
+      "shotSuccess": 34,
       "cleanSheets": 1,
+      "redCards": 0
+    },
+    {
+      "name": "phiLL0ve_u",
+      "proName": "T. T Mendes",
+      "position": "midfielder",
+      "proPosition": "14",
+      "overall": 88,
+      "gamesPlayed": 223,
+      "goals": 64,
+      "assists": 78,
+      "winRate": 66,
+      "rating": 7.6,
+      "motm": 26,
+      "passSuccess": 77,
+      "passesMade": 3451,
+      "tackleSuccess": 50,
+      "tacklesMade": 430,
+      "shotSuccess": 32,
+      "cleanSheets": 0,
       "redCards": 0
     },
     {
@@ -115,16 +115,16 @@
       "position": "midfielder",
       "proPosition": "14",
       "overall": 86,
-      "gamesPlayed": 127,
-      "goals": 48,
-      "assists": 93,
-      "winRate": 68,
-      "rating": 7.5,
-      "motm": 18,
-      "passSuccess": 78,
-      "passesMade": 2259,
+      "gamesPlayed": 130,
+      "goals": 53,
+      "assists": 97,
+      "winRate": 69,
+      "rating": 7.6,
+      "motm": 19,
+      "passSuccess": 79,
+      "passesMade": 2326,
       "tackleSuccess": 19,
-      "tacklesMade": 138,
+      "tacklesMade": 146,
       "shotSuccess": 27,
       "cleanSheets": 1,
       "redCards": 0
@@ -155,14 +155,14 @@
       "position": "forward",
       "proPosition": "25",
       "overall": 83,
-      "gamesPlayed": 143,
+      "gamesPlayed": 144,
       "goals": 26,
-      "assists": 34,
+      "assists": 35,
       "winRate": 70,
       "rating": 7.7,
       "motm": 18,
       "passSuccess": 83,
-      "passesMade": 2140,
+      "passesMade": 2156,
       "tackleSuccess": 30,
       "tacklesMade": 249,
       "shotSuccess": 30,
@@ -195,16 +195,16 @@
       "position": "defender",
       "proPosition": "5",
       "overall": 90,
-      "gamesPlayed": 223,
+      "gamesPlayed": 226,
       "goals": 8,
       "assists": 10,
       "winRate": 65,
       "rating": 7.5,
-      "motm": 17,
+      "motm": 18,
       "passSuccess": 81,
-      "passesMade": 2482,
-      "tackleSuccess": 27,
-      "tacklesMade": 388,
+      "passesMade": 2512,
+      "tackleSuccess": 28,
+      "tacklesMade": 401,
       "shotSuccess": 24,
       "cleanSheets": 13,
       "redCards": 3
@@ -291,6 +291,70 @@
     }
   ],
   "matches": [
+    {
+      "matchId": "264558851860465",
+      "playedAt": "2026-12-19T22:16:19.000Z",
+      "opponent": "I  ßelt2a§§  I",
+      "opponentId": "2733233",
+      "goalsFor": 5,
+      "goalsAgainst": 2,
+      "result": "W",
+      "motm": "brunhms_220685",
+      "scorers": [
+        {
+          "name": "CeloLudolfR",
+          "goals": 2
+        },
+        {
+          "name": "SandroJuniorBM",
+          "goals": 2
+        },
+        {
+          "name": "Matheusdvc",
+          "goals": 1
+        }
+      ]
+    },
+    {
+      "matchId": "264770086020249",
+      "playedAt": "2026-12-19T21:56:25.000Z",
+      "opponent": "LosPolosFC",
+      "opponentId": "67782",
+      "goalsFor": 3,
+      "goalsAgainst": 0,
+      "result": "W",
+      "motm": "phiLL0ve_u",
+      "scorers": [
+        {
+          "name": "SandroJuniorBM",
+          "goals": 2
+        },
+        {
+          "name": "CeloLudolfR",
+          "goals": 1
+        }
+      ]
+    },
+    {
+      "matchId": "264706134370195",
+      "playedAt": "2026-12-19T21:36:02.000Z",
+      "opponent": "Shabibeh FC",
+      "opponentId": "2481993",
+      "goalsFor": 7,
+      "goalsAgainst": 1,
+      "result": "W",
+      "motm": "Matheusdvc",
+      "scorers": [
+        {
+          "name": "Matheusdvc",
+          "goals": 4
+        },
+        {
+          "name": "SandroJuniorBM",
+          "goals": 2
+        }
+      ]
+    },
     {
       "matchId": "262750680340240",
       "playedAt": "2026-12-19T08:03:40.000Z",
@@ -413,73 +477,13 @@
           "goals": 1
         }
       ]
-    },
-    {
-      "matchId": "258132683120255",
-      "playedAt": "2026-12-17T04:16:52.000Z",
-      "opponent": "FC  Madrid",
-      "opponentId": "327787",
-      "goalsFor": 4,
-      "goalsAgainst": 1,
-      "result": "W",
-      "motm": "viricciardi",
-      "scorers": [
-        {
-          "name": "pinage10",
-          "goals": 2
-        },
-        {
-          "name": "Matheusdvc",
-          "goals": 1
-        },
-        {
-          "name": "Samwiseee27",
-          "goals": 1
-        }
-      ]
-    },
-    {
-      "matchId": "258152596960442",
-      "playedAt": "2026-12-17T04:04:27.000Z",
-      "opponent": "Los Lobos Gro",
-      "opponentId": "470992",
-      "goalsFor": 3,
-      "goalsAgainst": 1,
-      "result": "W",
-      "motm": "Matheusdvc",
-      "scorers": [
-        {
-          "name": "pinage10",
-          "goals": 2
-        },
-        {
-          "name": "CeloLudolfR",
-          "goals": 1
-        }
-      ]
-    },
-    {
-      "matchId": "258062702880196",
-      "playedAt": "2026-12-17T03:44:37.000Z",
-      "opponent": "Money",
-      "opponentId": "57392",
-      "goalsFor": 1,
-      "goalsAgainst": 2,
-      "result": "L",
-      "motm": "jlguariglia",
-      "scorers": [
-        {
-          "name": "pinage10",
-          "goals": 1
-        }
-      ]
     }
   ],
   "form": [
+    "W",
+    "W",
+    "W",
     "L",
-    "W",
-    "W",
-    "D",
     "W"
   ],
   "source": {
