@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:32:07.081Z",
+  "updatedAt": "2026-12-20T12:38:27.092Z",
   "team": "Brazuca FC",
   "season": "2026/27",
   "source": "https://fraservalleysoccer.spappz.com/webapps/spappz_live/team_info?reg_year=2027&id=1073",
@@ -45,13 +45,13 @@
     {
       "pos": 4,
       "team": "Albion Legacy FC",
-      "gp": 10,
+      "gp": 11,
       "w": 3,
       "d": 2,
-      "l": 5,
-      "gf": 17,
-      "ga": 37,
-      "gd": -20,
+      "l": 6,
+      "gf": 19,
+      "ga": 44,
+      "gd": -25,
       "pts": 11
     },
     {
@@ -81,14 +81,14 @@
     {
       "pos": 7,
       "team": "Ridge Meadows Chargers",
-      "gp": 10,
-      "w": 1,
+      "gp": 11,
+      "w": 2,
       "d": 0,
       "l": 9,
-      "gf": 17,
-      "ga": 43,
-      "gd": -26,
-      "pts": 3
+      "gf": 24,
+      "ga": 45,
+      "gd": -21,
+      "pts": 6
     }
   ]
 }
