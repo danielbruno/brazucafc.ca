@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:36:33.117Z",
+  "updatedAt": "2026-12-23T02:52:43.844Z",
   "club": {
     "id": "351608",
     "name": "eBrazuca FC",
@@ -8,25 +8,25 @@
     "stadium": "Estádio de ní"
   },
   "record": {
-    "gamesPlayed": 276,
+    "gamesPlayed": 277,
     "wins": 185,
-    "ties": 28,
+    "ties": 29,
     "losses": 63,
-    "goals": 754,
-    "goalsAgainst": 397,
+    "goals": 755,
+    "goalsAgainst": 398,
     "goalDifference": 357,
     "winRate": 67,
-    "skillRating": 2315,
+    "skillRating": 2306,
     "promotions": 13,
     "relegations": 0,
     "winStreak": 0,
-    "unbeatenStreak": 5
+    "unbeatenStreak": 6
   },
   "positionCount": {
     "midfielder": 5,
     "goalkeeper": 0,
-    "forward": 5,
-    "defender": 2
+    "forward": 6,
+    "defender": 1
   },
   "members": [
     {
@@ -35,14 +35,14 @@
       "position": "forward",
       "proPosition": "25",
       "overall": 84,
-      "gamesPlayed": 204,
+      "gamesPlayed": 205,
       "goals": 201,
       "assists": 125,
       "winRate": 67,
       "rating": 7.7,
       "motm": 39,
       "passSuccess": 78,
-      "passesMade": 2850,
+      "passesMade": 2870,
       "tackleSuccess": 8,
       "tacklesMade": 224,
       "shotSuccess": 40,
@@ -74,17 +74,17 @@
       "proName": "T. T Mendes",
       "position": "midfielder",
       "proPosition": "14",
-      "overall": 89,
-      "gamesPlayed": 245,
+      "overall": 88,
+      "gamesPlayed": 246,
       "goals": 71,
-      "assists": 83,
+      "assists": 84,
       "winRate": 67,
       "rating": 7.6,
       "motm": 28,
       "passSuccess": 78,
-      "passesMade": 3770,
+      "passesMade": 3786,
       "tackleSuccess": 49,
-      "tacklesMade": 472,
+      "tacklesMade": 473,
       "shotSuccess": 33,
       "cleanSheets": 0,
       "redCards": 0
@@ -152,20 +152,20 @@
     {
       "name": "viricciardi",
       "proName": "V. Ricci",
-      "position": "defender",
-      "proPosition": "5",
-      "overall": 85,
-      "gamesPlayed": 165,
-      "goals": 29,
+      "position": "forward",
+      "proPosition": "25",
+      "overall": 83,
+      "gamesPlayed": 166,
+      "goals": 30,
       "assists": 44,
       "winRate": 71,
       "rating": 7.7,
       "motm": 24,
       "passSuccess": 83,
-      "passesMade": 2485,
+      "passesMade": 2503,
       "tackleSuccess": 29,
-      "tacklesMade": 277,
-      "shotSuccess": 31,
+      "tacklesMade": 278,
+      "shotSuccess": 32,
       "cleanSheets": 1,
       "redCards": 0
     },
@@ -195,16 +195,16 @@
       "position": "defender",
       "proPosition": "5",
       "overall": 90,
-      "gamesPlayed": 241,
+      "gamesPlayed": 242,
       "goals": 9,
       "assists": 10,
       "winRate": 65,
       "rating": 7.5,
       "motm": 19,
       "passSuccess": 81,
-      "passesMade": 2644,
+      "passesMade": 2657,
       "tackleSuccess": 28,
-      "tacklesMade": 425,
+      "tacklesMade": 428,
       "shotSuccess": 25,
       "cleanSheets": 14,
       "redCards": 3
@@ -215,16 +215,16 @@
       "position": "midfielder",
       "proPosition": "14",
       "overall": 86,
-      "gamesPlayed": 100,
+      "gamesPlayed": 101,
       "goals": 4,
       "assists": 8,
-      "winRate": 71,
+      "winRate": 70,
       "rating": 7.4,
-      "motm": 12,
+      "motm": 13,
       "passSuccess": 83,
-      "passesMade": 980,
-      "tackleSuccess": 35,
-      "tacklesMade": 161,
+      "passesMade": 989,
+      "tackleSuccess": 34,
+      "tacklesMade": 163,
       "shotSuccess": 18,
       "cleanSheets": 8,
       "redCards": 0
@@ -291,6 +291,22 @@
     }
   ],
   "matches": [
+    {
+      "matchId": "272878597720195",
+      "playedAt": "2026-12-23T02:47:08.000Z",
+      "opponent": "K3 FC",
+      "opponentId": "49166",
+      "goalsFor": 1,
+      "goalsAgainst": 1,
+      "result": "D",
+      "motm": "multithread13",
+      "scorers": [
+        {
+          "name": "viricciardi",
+          "goals": 1
+        }
+      ]
+    },
     {
       "matchId": "267550528950397",
       "playedAt": "2026-12-20T23:54:59.000Z",
@@ -486,31 +502,11 @@
           "goals": 1
         }
       ]
-    },
-    {
-      "matchId": "266788957660282",
-      "playedAt": "2026-12-20T20:14:57.000Z",
-      "opponent": "LosClassics",
-      "opponentId": "51957",
-      "goalsFor": 3,
-      "goalsAgainst": 0,
-      "result": "W",
-      "motm": "viricciardi",
-      "scorers": [
-        {
-          "name": "CeloLudolfR",
-          "goals": 1
-        },
-        {
-          "name": "jlguariglia",
-          "goals": 1
-        }
-      ]
     }
   ],
   "form": [
     "D",
-    "W",
+    "D",
     "W",
     "W",
     "W"
