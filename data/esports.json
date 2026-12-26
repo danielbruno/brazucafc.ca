@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:55:02.024Z",
+  "updatedAt": "2026-12-26T01:42:14.781Z",
   "club": {
     "id": "351608",
     "name": "eBrazuca FC",
@@ -8,25 +8,25 @@
     "stadium": "Estádio de ní"
   },
   "record": {
-    "gamesPlayed": 290,
-    "wins": 191,
+    "gamesPlayed": 292,
+    "wins": 193,
     "ties": 31,
     "losses": 68,
-    "goals": 785,
-    "goalsAgainst": 423,
-    "goalDifference": 362,
+    "goals": 798,
+    "goalsAgainst": 425,
+    "goalDifference": 373,
     "winRate": 66,
-    "skillRating": 2238,
+    "skillRating": 2273,
     "promotions": 13,
     "relegations": 0,
-    "winStreak": 0,
-    "unbeatenStreak": 0
+    "winStreak": 2,
+    "unbeatenStreak": 2
   },
   "positionCount": {
     "midfielder": 5,
     "goalkeeper": 0,
-    "forward": 5,
-    "defender": 2
+    "forward": 6,
+    "defender": 1
   },
   "members": [
     {
@@ -35,17 +35,17 @@
       "position": "forward",
       "proPosition": "25",
       "overall": 84,
-      "gamesPlayed": 217,
-      "goals": 208,
-      "assists": 129,
+      "gamesPlayed": 219,
+      "goals": 213,
+      "assists": 134,
       "winRate": 66,
       "rating": 7.7,
-      "motm": 40,
+      "motm": 42,
       "passSuccess": 78,
-      "passesMade": 3056,
+      "passesMade": 3098,
       "tackleSuccess": 8,
-      "tacklesMade": 235,
-      "shotSuccess": 39,
+      "tacklesMade": 238,
+      "shotSuccess": 40,
       "cleanSheets": 1,
       "redCards": 0
     },
@@ -54,15 +54,15 @@
       "proName": "Celinho",
       "position": "forward",
       "proPosition": "25",
-      "overall": 87,
-      "gamesPlayed": 215,
-      "goals": 192,
-      "assists": 95,
+      "overall": 86,
+      "gamesPlayed": 217,
+      "goals": 200,
+      "assists": 96,
       "winRate": 66,
       "rating": 7.4,
       "motm": 16,
       "passSuccess": 74,
-      "passesMade": 2733,
+      "passesMade": 2753,
       "tackleSuccess": 53,
       "tacklesMade": 134,
       "shotSuccess": 33,
@@ -74,18 +74,18 @@
       "proName": "T. T Mendes",
       "position": "midfielder",
       "proPosition": "14",
-      "overall": 87,
-      "gamesPlayed": 259,
+      "overall": 86,
+      "gamesPlayed": 261,
       "goals": 74,
-      "assists": 86,
+      "assists": 90,
       "winRate": 66,
       "rating": 7.6,
       "motm": 28,
       "passSuccess": 78,
-      "passesMade": 3979,
+      "passesMade": 4038,
       "tackleSuccess": 49,
-      "tacklesMade": 503,
-      "shotSuccess": 34,
+      "tacklesMade": 506,
+      "shotSuccess": 33,
       "cleanSheets": 0,
       "redCards": 0
     },
@@ -152,17 +152,17 @@
     {
       "name": "viricciardi",
       "proName": "V. Ricci",
-      "position": "defender",
-      "proPosition": "5",
-      "overall": 84,
-      "gamesPlayed": 179,
+      "position": "forward",
+      "proPosition": "25",
+      "overall": 82,
+      "gamesPlayed": 180,
       "goals": 33,
-      "assists": 50,
+      "assists": 52,
       "winRate": 69,
       "rating": 7.7,
       "motm": 27,
       "passSuccess": 83,
-      "passesMade": 2718,
+      "passesMade": 2725,
       "tackleSuccess": 29,
       "tacklesMade": 303,
       "shotSuccess": 31,
@@ -195,16 +195,16 @@
       "position": "defender",
       "proPosition": "5",
       "overall": 90,
-      "gamesPlayed": 255,
+      "gamesPlayed": 257,
       "goals": 9,
       "assists": 10,
       "winRate": 64,
       "rating": 7.5,
       "motm": 19,
       "passSuccess": 81,
-      "passesMade": 2774,
+      "passesMade": 2811,
       "tackleSuccess": 28,
-      "tacklesMade": 450,
+      "tacklesMade": 458,
       "shotSuccess": 24,
       "cleanSheets": 16,
       "redCards": 3
@@ -215,16 +215,16 @@
       "position": "midfielder",
       "proPosition": "14",
       "overall": 85,
-      "gamesPlayed": 110,
+      "gamesPlayed": 112,
       "goals": 4,
       "assists": 8,
       "winRate": 69,
       "rating": 7.4,
       "motm": 14,
       "passSuccess": 83,
-      "passesMade": 1059,
+      "passesMade": 1086,
       "tackleSuccess": 34,
-      "tacklesMade": 175,
+      "tacklesMade": 181,
       "shotSuccess": 16,
       "cleanSheets": 9,
       "redCards": 0
@@ -291,6 +291,66 @@
     }
   ],
   "matches": [
+    {
+      "matchId": "281238866580442",
+      "playedAt": "2026-12-26T01:41:13.000Z",
+      "opponent": "FC Tijuana",
+      "opponentId": "73542",
+      "goalsFor": 2,
+      "goalsAgainst": 4,
+      "result": "L",
+      "motm": "multithread13",
+      "scorers": [
+        {
+          "name": "CeloLudolfR",
+          "goals": 1
+        },
+        {
+          "name": "brunhms_220685",
+          "goals": 1
+        }
+      ]
+    },
+    {
+      "matchId": "281560080910177",
+      "playedAt": "2026-12-26T01:19:56.000Z",
+      "opponent": "Tiqklezapeekal",
+      "opponentId": "122363",
+      "goalsFor": 7,
+      "goalsAgainst": 1,
+      "result": "W",
+      "motm": "pinage10",
+      "scorers": [
+        {
+          "name": "CeloLudolfR",
+          "goals": 4
+        },
+        {
+          "name": "pinage10",
+          "goals": 3
+        }
+      ]
+    },
+    {
+      "matchId": "281382364080196",
+      "playedAt": "2026-12-26T00:55:05.000Z",
+      "opponent": "Sask Avengas",
+      "opponentId": "771857",
+      "goalsFor": 6,
+      "goalsAgainst": 1,
+      "result": "W",
+      "motm": "pinage10",
+      "scorers": [
+        {
+          "name": "CeloLudolfR",
+          "goals": 4
+        },
+        {
+          "name": "pinage10",
+          "goals": 2
+        }
+      ]
+    },
     {
       "matchId": "275784964390149",
       "playedAt": "2026-12-24T05:16:56.000Z",
@@ -412,65 +472,14 @@
           "goals": 2
         }
       ]
-    },
-    {
-      "matchId": "275998040240469",
-      "playedAt": "2026-12-24T02:33:27.000Z",
-      "opponent": "Torre Rise",
-      "opponentId": "1244746",
-      "goalsFor": 3,
-      "goalsAgainst": 3,
-      "result": "D",
-      "motm": null,
-      "scorers": [
-        {
-          "name": "viricciardi",
-          "goals": 1
-        },
-        {
-          "name": "phiLL0ve_u",
-          "goals": 1
-        },
-        {
-          "name": "pinage10",
-          "goals": 1
-        }
-      ]
-    },
-    {
-      "matchId": "275762453750206",
-      "playedAt": "2026-12-24T02:13:44.000Z",
-      "opponent": "Torre Rise",
-      "opponentId": "1244746",
-      "goalsFor": 4,
-      "goalsAgainst": 4,
-      "result": "D",
-      "motm": "viricciardi",
-      "scorers": [
-        {
-          "name": "viricciardi",
-          "goals": 1
-        }
-      ]
-    },
-    {
-      "matchId": "273342033170438",
-      "playedAt": "2026-12-23T04:07:41.000Z",
-      "opponent": "Death Star",
-      "opponentId": "64200",
-      "goalsFor": 0,
-      "goalsAgainst": 2,
-      "result": "L",
-      "motm": null,
-      "scorers": []
     }
   ],
   "form": [
     "L",
     "W",
     "W",
-    "W",
-    "L"
+    "L",
+    "W"
   ],
   "source": {
     "name": "EA Sports FC Pro Clubs",
