@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:00:09.475Z",
+  "updatedAt": "2026-12-26T23:59:17.502Z",
   "club": {
     "id": "351608",
     "name": "eBrazuca FC",
@@ -8,19 +8,19 @@
     "stadium": "Estádio de ní"
   },
   "record": {
-    "gamesPlayed": 298,
-    "wins": 196,
+    "gamesPlayed": 299,
+    "wins": 197,
     "ties": 31,
     "losses": 71,
-    "goals": 812,
-    "goalsAgainst": 436,
-    "goalDifference": 376,
+    "goals": 814,
+    "goalsAgainst": 437,
+    "goalDifference": 377,
     "winRate": 66,
-    "skillRating": 2225,
+    "skillRating": 2227,
     "promotions": 13,
     "relegations": 0,
-    "winStreak": 0,
-    "unbeatenStreak": 0
+    "winStreak": 1,
+    "unbeatenStreak": 1
   },
   "positionCount": {
     "midfielder": 5,
@@ -55,17 +55,17 @@
       "position": "forward",
       "proPosition": "25",
       "overall": 86,
-      "gamesPlayed": 223,
+      "gamesPlayed": 224,
       "goals": 206,
-      "assists": 96,
+      "assists": 97,
       "winRate": 66,
       "rating": 7.4,
       "motm": 16,
       "passSuccess": 74,
-      "passesMade": 2815,
+      "passesMade": 2827,
       "tackleSuccess": 53,
       "tacklesMade": 138,
-      "shotSuccess": 34,
+      "shotSuccess": 33,
       "cleanSheets": 0,
       "redCards": 0
     },
@@ -75,16 +75,16 @@
       "position": "midfielder",
       "proPosition": "14",
       "overall": 86,
-      "gamesPlayed": 267,
-      "goals": 74,
+      "gamesPlayed": 268,
+      "goals": 76,
       "assists": 93,
       "winRate": 66,
       "rating": 7.6,
       "motm": 28,
       "passSuccess": 78,
-      "passesMade": 4124,
+      "passesMade": 4140,
       "tackleSuccess": 49,
-      "tacklesMade": 514,
+      "tacklesMade": 515,
       "shotSuccess": 33,
       "cleanSheets": 0,
       "redCards": 0
@@ -115,16 +115,16 @@
       "position": "midfielder",
       "proPosition": "14",
       "overall": 85,
-      "gamesPlayed": 155,
+      "gamesPlayed": 156,
       "goals": 62,
-      "assists": 109,
+      "assists": 110,
       "winRate": 69,
       "rating": 7.5,
       "motm": 21,
       "passSuccess": 79,
-      "passesMade": 2769,
+      "passesMade": 2800,
       "tackleSuccess": 18,
-      "tacklesMade": 163,
+      "tacklesMade": 165,
       "shotSuccess": 26,
       "cleanSheets": 1,
       "redCards": 0
@@ -195,14 +195,14 @@
       "position": "defender",
       "proPosition": "5",
       "overall": 90,
-      "gamesPlayed": 263,
+      "gamesPlayed": 264,
       "goals": 11,
       "assists": 11,
       "winRate": 64,
       "rating": 7.5,
       "motm": 19,
       "passSuccess": 81,
-      "passesMade": 2870,
+      "passesMade": 2890,
       "tackleSuccess": 28,
       "tacklesMade": 467,
       "shotSuccess": 26,
@@ -291,6 +291,22 @@
     }
   ],
   "matches": [
+    {
+      "matchId": "284010658090454",
+      "playedAt": "2026-12-26T23:49:36.000Z",
+      "opponent": "FC ZULIA",
+      "opponentId": "430478",
+      "goalsFor": 2,
+      "goalsAgainst": 1,
+      "result": "W",
+      "motm": null,
+      "scorers": [
+        {
+          "name": "phiLL0ve_u",
+          "goals": 2
+        }
+      ]
+    },
     {
       "matchId": "281794129200266",
       "playedAt": "2026-12-26T03:13:35.000Z",
@@ -452,34 +468,14 @@
       "result": "L",
       "motm": null,
       "scorers": []
-    },
-    {
-      "matchId": "275916558860037",
-      "playedAt": "2026-12-24T04:56:45.000Z",
-      "opponent": "Sturm DaSH",
-      "opponentId": "300341",
-      "goalsFor": 4,
-      "goalsAgainst": 0,
-      "result": "W",
-      "motm": "Matheusdvc",
-      "scorers": [
-        {
-          "name": "Samwiseee27",
-          "goals": 1
-        },
-        {
-          "name": "pinage10",
-          "goals": 1
-        }
-      ]
     }
   ],
   "form": [
+    "W",
     "L",
     "W",
     "W",
-    "L",
-    "W"
+    "L"
   ],
   "source": {
     "name": "EA Sports FC Pro Clubs",
