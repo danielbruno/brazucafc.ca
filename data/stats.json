@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:52:56Z",
+  "updatedAt": "2026-12-29T00:13:43Z",
   "legend": [
     [
       "G",
@@ -35,9 +35,9 @@
         "slug": "diego",
         "photo": "assets/img/squad/diego.jpg",
         "stats": {
-          "g": 11,
-          "a": 10,
-          "gPlusA": 21
+          "g": 14,
+          "a": 13,
+          "gPlusA": 27
         }
       },
       {
@@ -52,9 +52,9 @@
         "slug": "henrique",
         "photo": "assets/img/squad/henrique.jpg",
         "stats": {
-          "g": 10,
-          "a": 6,
-          "gPlusA": 16
+          "g": 13,
+          "a": 9,
+          "gPlusA": 22
         }
       },
       {
@@ -69,9 +69,26 @@
         "slug": "felipe",
         "photo": "assets/img/squad/felipe.jpg",
         "stats": {
-          "g": 5,
+          "g": 6,
           "a": 7,
-          "gPlusA": 12
+          "gPlusA": 13
+        }
+      },
+      {
+        "key": "andre-pinage",
+        "nickname": "Hulk",
+        "name": "Andre Pinage",
+        "number": 11,
+        "position": "Forwards",
+        "positionOrder": 6,
+        "foot": "Right",
+        "current": true,
+        "slug": "hulk",
+        "photo": "assets/img/squad/hulk.jpg",
+        "stats": {
+          "g": 7,
+          "a": 2,
+          "gPlusA": 9
         }
       },
       {
@@ -109,23 +126,6 @@
         }
       },
       {
-        "key": "andre-pinage",
-        "nickname": "Hulk",
-        "name": "Andre Pinage",
-        "number": 11,
-        "position": "Forwards",
-        "positionOrder": 6,
-        "foot": "Right",
-        "current": true,
-        "slug": "hulk",
-        "photo": "assets/img/squad/hulk.jpg",
-        "stats": {
-          "g": 5,
-          "a": 1,
-          "gPlusA": 6
-        }
-      },
-      {
         "key": "alison-marangao",
         "nickname": "Alison",
         "name": "Alison Marangao",
@@ -138,8 +138,8 @@
         "photo": "assets/img/squad/alison.jpg",
         "stats": {
           "g": 1,
-          "a": 5,
-          "gPlusA": 6
+          "a": 6,
+          "gPlusA": 7
         }
       },
       {
@@ -155,7 +155,41 @@
         "photo": "assets/img/squad/gabriel.jpg",
         "stats": {
           "g": 3,
-          "a": 1,
+          "a": 2,
+          "gPlusA": 5
+        }
+      },
+      {
+        "key": "vitor-samone",
+        "nickname": "Vitor",
+        "name": "Vitor Samone",
+        "number": 5,
+        "position": "Defensive Midfielders",
+        "positionOrder": 4,
+        "foot": "Right",
+        "current": true,
+        "slug": "vitor",
+        "photo": "assets/img/squad/vitor.jpg",
+        "stats": {
+          "g": 2,
+          "a": 3,
+          "gPlusA": 5
+        }
+      },
+      {
+        "key": "leonardo-da-ruiz-correia",
+        "nickname": "Leo",
+        "name": "Leonardo da Ruiz Correia",
+        "number": 2,
+        "position": "Full-Backs",
+        "positionOrder": 2,
+        "foot": "Right",
+        "current": true,
+        "slug": "leo",
+        "photo": "assets/img/squad/leo.jpg",
+        "stats": {
+          "g": 1,
+          "a": 3,
           "gPlusA": 4
         }
       },
@@ -190,40 +224,6 @@
         "stats": {
           "g": 1,
           "a": 2,
-          "gPlusA": 3
-        }
-      },
-      {
-        "key": "vitor-samone",
-        "nickname": "Vitor",
-        "name": "Vitor Samone",
-        "number": 5,
-        "position": "Defensive Midfielders",
-        "positionOrder": 4,
-        "foot": "Right",
-        "current": true,
-        "slug": "vitor",
-        "photo": "assets/img/squad/vitor.jpg",
-        "stats": {
-          "g": 1,
-          "a": 2,
-          "gPlusA": 3
-        }
-      },
-      {
-        "key": "leonardo-da-ruiz-correia",
-        "nickname": "Leo",
-        "name": "Leonardo da Ruiz Correia",
-        "number": 2,
-        "position": "Full-Backs",
-        "positionOrder": 2,
-        "foot": "Right",
-        "current": true,
-        "slug": "leo",
-        "photo": "assets/img/squad/leo.jpg",
-        "stats": {
-          "g": 0,
-          "a": 3,
           "gPlusA": 3
         }
       },
@@ -382,9 +382,9 @@
       }
     ],
     "totals": {
-      "g": 51,
-      "a": 45,
-      "gPlusA": 96,
+      "g": 62,
+      "a": 55,
+      "gPlusA": 117,
       "players": 21
     }
   },
@@ -414,9 +414,9 @@
         "slug": "diego",
         "photo": "assets/img/squad/diego.jpg",
         "stats": {
-          "g": 26,
-          "a": 11,
-          "gPlusA": 37
+          "g": 29,
+          "a": 14,
+          "gPlusA": 43
         },
         "seasons": 3
       },
@@ -432,11 +432,29 @@
         "slug": "hulk",
         "photo": "assets/img/squad/hulk.jpg",
         "stats": {
-          "g": 32,
-          "a": 1,
-          "gPlusA": 33
+          "g": 34,
+          "a": 2,
+          "gPlusA": 36
         },
         "seasons": 4
+      },
+      {
+        "key": "henrique-noujeimi",
+        "nickname": "Henrique",
+        "name": "Henrique Noujeimi",
+        "number": 19,
+        "position": "Attacking Midfielders",
+        "positionOrder": 5,
+        "foot": "Right",
+        "current": true,
+        "slug": "henrique",
+        "photo": "assets/img/squad/henrique.jpg",
+        "stats": {
+          "g": 13,
+          "a": 9,
+          "gPlusA": 22
+        },
+        "seasons": 1
       },
       {
         "key": "ramon-jorio",
@@ -468,9 +486,9 @@
         "slug": "felipe",
         "photo": "assets/img/squad/felipe.jpg",
         "stats": {
-          "g": 9,
+          "g": 10,
           "a": 9,
-          "gPlusA": 18
+          "gPlusA": 19
         },
         "seasons": 4
       },
@@ -491,24 +509,6 @@
           "gPlusA": 16
         },
         "seasons": 3
-      },
-      {
-        "key": "henrique-noujeimi",
-        "nickname": "Henrique",
-        "name": "Henrique Noujeimi",
-        "number": 19,
-        "position": "Attacking Midfielders",
-        "positionOrder": 5,
-        "foot": "Right",
-        "current": true,
-        "slug": "henrique",
-        "photo": "assets/img/squad/henrique.jpg",
-        "stats": {
-          "g": 10,
-          "a": 6,
-          "gPlusA": 16
-        },
-        "seasons": 1
       },
       {
         "key": "igor-paiva",
@@ -541,10 +541,28 @@
         "photo": "assets/img/squad/alison.jpg",
         "stats": {
           "g": 3,
-          "a": 7,
-          "gPlusA": 10
+          "a": 8,
+          "gPlusA": 11
         },
         "seasons": 3
+      },
+      {
+        "key": "gabriel-lloyd",
+        "nickname": "P Bayer",
+        "name": "Gabriel Lloyd",
+        "number": 9,
+        "position": "Forwards",
+        "positionOrder": 6,
+        "foot": "Right",
+        "current": true,
+        "slug": "gabriel",
+        "photo": "assets/img/squad/gabriel.jpg",
+        "stats": {
+          "g": 5,
+          "a": 3,
+          "gPlusA": 8
+        },
+        "seasons": 2
       },
       {
         "key": "leonardo-novais",
@@ -565,24 +583,6 @@
         "seasons": 1
       },
       {
-        "key": "gabriel-lloyd",
-        "nickname": "P Bayer",
-        "name": "Gabriel Lloyd",
-        "number": 9,
-        "position": "Forwards",
-        "positionOrder": 6,
-        "foot": "Right",
-        "current": true,
-        "slug": "gabriel",
-        "photo": "assets/img/squad/gabriel.jpg",
-        "stats": {
-          "g": 5,
-          "a": 2,
-          "gPlusA": 7
-        },
-        "seasons": 2
-      },
-      {
         "key": "renan-gouveia",
         "nickname": "Renan",
         "name": "Renan Gouveia",
@@ -599,6 +599,42 @@
           "gPlusA": 6
         },
         "seasons": 4
+      },
+      {
+        "key": "vitor-samone",
+        "nickname": "Vitor",
+        "name": "Vitor Samone",
+        "number": 5,
+        "position": "Defensive Midfielders",
+        "positionOrder": 4,
+        "foot": "Right",
+        "current": true,
+        "slug": "vitor",
+        "photo": "assets/img/squad/vitor.jpg",
+        "stats": {
+          "g": 3,
+          "a": 3,
+          "gPlusA": 6
+        },
+        "seasons": 2
+      },
+      {
+        "key": "leonardo-da-ruiz-correia",
+        "nickname": "Leo",
+        "name": "Leonardo da Ruiz Correia",
+        "number": 2,
+        "position": "Full-Backs",
+        "positionOrder": 2,
+        "foot": "Right",
+        "current": true,
+        "slug": "leo",
+        "photo": "assets/img/squad/leo.jpg",
+        "stats": {
+          "g": 1,
+          "a": 4,
+          "gPlusA": 5
+        },
+        "seasons": 2
       },
       {
         "key": "alexandre-cesar",
@@ -725,42 +761,6 @@
           "gPlusA": 4
         },
         "seasons": 3
-      },
-      {
-        "key": "vitor-samone",
-        "nickname": "Vitor",
-        "name": "Vitor Samone",
-        "number": 5,
-        "position": "Defensive Midfielders",
-        "positionOrder": 4,
-        "foot": "Right",
-        "current": true,
-        "slug": "vitor",
-        "photo": "assets/img/squad/vitor.jpg",
-        "stats": {
-          "g": 2,
-          "a": 2,
-          "gPlusA": 4
-        },
-        "seasons": 2
-      },
-      {
-        "key": "leonardo-da-ruiz-correia",
-        "nickname": "Leo",
-        "name": "Leonardo da Ruiz Correia",
-        "number": 2,
-        "position": "Full-Backs",
-        "positionOrder": 2,
-        "foot": "Right",
-        "current": true,
-        "slug": "leo",
-        "photo": "assets/img/squad/leo.jpg",
-        "stats": {
-          "g": 0,
-          "a": 4,
-          "gPlusA": 4
-        },
-        "seasons": 2
       },
       {
         "key": "thiago-bernardo",
@@ -1070,9 +1070,9 @@
       }
     ],
     "totals": {
-      "g": 179,
-      "a": 57,
-      "gPlusA": 236,
+      "g": 190,
+      "a": 67,
+      "gPlusA": 257,
       "players": 37
     }
   },
